@@ -1,5 +1,5 @@
 context:
-  version: "0.7.3"
+  version: "0.7.4"
 
 package:
   name: arf
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/eitsupi/arf/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 773d70c69bcd066e453b65a385ae1a709cdd00114c630e420c3708e4320e2fc2
+  sha256: 07ab37d598942d7085635b2edf9d8f2de14c2050b56dee83d59647d0c35cc2d4
 
 build:
   number: 0
